@@ -1,0 +1,2 @@
+-- Deterministic local-only fixtures are introduced with the first schema
+-- migration. Never place production data or credentials in this file.
