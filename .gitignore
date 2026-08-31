@@ -47,12 +47,12 @@ next-env.d.ts
 *.dump
 *.backup
 
-# Specs and runbooks stay local — GitHub is production code only
+# Specs and runbooks stay local — GitHub is production code (+ README only)
 /docs/
 /CLAUDE.md
 /AGENTS.md
-/README.md
 /*.md
+!/README.md
 /kameti-scaffold/
 /test-results/
 /playwright-report/
