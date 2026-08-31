@@ -17,7 +17,7 @@ jobs:
       # Prefer pinning third-party Actions to full commit SHAs before production.
       - uses: actions/checkout@v4
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
         with:
           version: 11.24.0
 
@@ -45,7 +45,7 @@ jobs:
       # Prefer pinning third-party Actions to full commit SHAs before production.
       - uses: actions/checkout@v4
 
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
         with:
           version: 11.24.0
 
